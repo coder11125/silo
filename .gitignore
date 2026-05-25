@@ -1,0 +1,22 @@
+# Binary
+/silo
+
+# Database
+*.db
+
+# Frontend build
+ui/dist/
+ui/node_modules/
+
+# Go
+vendor/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
